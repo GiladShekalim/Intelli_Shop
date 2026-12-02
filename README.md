@@ -1,6 +1,6 @@
 # IntelliShop
 
-IntelliShop is a web-based application that aggregates, enhances, stores, and serves discount/coupon data in one convinent platform for consumers. It integrates a Selenium scraping pipeline, an AI enhancement stage using the Groq API, MongoDB-backed models and queries, and a web UI for authentication, personalization, search/filtering, and favorites.
+IntelliShop is a web-based application that aggregates, enhances, stores, and serves discount/coupon data in one convenient platform for consumers. It integrates a Selenium scraping pipeline, an AI enhancement stage using the Groq API, MongoDB-backed models and queries, and a web UI for authentication, personalization, search/filtering, and favorites.
 
 ## 🟦 Quick start
 
@@ -61,7 +61,7 @@ Subsystems and purposes:
 - Web application (Django): HTTP routing, views, templates, static assets, sessions/auth, personalization
 - Data layer (MongoDB + SQLite for sessions/admin): schema validation, import/export, filtered queries
 - Scraper (Selenium): multi-source scraping to JSON files
-- AI enhancement (Groq): schema-constrained enrichment and normalization with fail and request handeling
+- AI enhancement (Groq): schema-constrained enrichment and normalization with fail and request handling
 - Validation: imports enhanced JSON into MongoDB with logging
 - Orchestration: setup scripts, environment management, test discovery and QA report generation
 
